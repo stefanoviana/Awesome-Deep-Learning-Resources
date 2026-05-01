@@ -124,6 +124,8 @@ I find that the key of intelligence and cognition is a very interesting subject 
 
 <a name="some-datasets" />
 
+- [DeepAlpha](https://github.com/stefanoviana/deepalpha) - AI crypto trading bot with ML ensemble (XGBoost + Transformers + GNN) + pump scanner. 4 bot types, 12 exchanges, Telegram alerts. Open source.
+
 ### Some Datasets
 
 Those are resources I have found that seems interesting to develop models onto.
